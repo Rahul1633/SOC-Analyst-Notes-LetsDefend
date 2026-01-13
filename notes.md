@@ -232,3 +232,8 @@ In MITRE ATT&CK, **Software** refers to tools and malware used by threat actors.
 Each software entry includes a **unique ID, name, and description** to support adversary tracking and analysis.
 
 ![Software Example](https://github.com/user-attachments/assets/e15bfb55-b788-4533-9531-5b328a8e31aa)
+
+
+Introduction to Phishing
+A phishing attack is a type of attack that usually aims to steal the user's personal information by tricking them into clicking on malicious links in emails or running malicious files on their computer.
+Phishing attacks fall into the "Delivery" phase of the Cyber Kill Chain model created to analyze cyber-attacks
