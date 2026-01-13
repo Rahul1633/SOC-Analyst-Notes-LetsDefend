@@ -125,3 +125,110 @@ The final phase where the attacker achieves their goals, such as:
 - Credential theft  
 - Lateral movement  
 - System disruption  
+
+# 🎯 MITRE ATT&CK Framework
+
+## What is the MITRE ATT&CK Framework?
+
+**MITRE ATT&CK** is a framework introduced by **MITRE in 2013** that documents adversary **tactics and techniques** across the attack lifecycle.  
+It enables systematic analysis of cyber attacks and is widely used for **detection, investigation, and defense planning**.
+
+---
+
+## What is the MITRE ATT&CK Matrix?
+
+The **MITRE ATT&CK Matrix** is a visual representation of adversary tactics and techniques.  
+It helps security teams **classify, analyze, and visualize attacker behavior**, and it can be customized for different environments and use cases.
+
+---
+
+## Types of MITRE ATT&CK Matrices
+
+### Enterprise Matrix
+The **Enterprise Matrix** is the first and most comprehensive MITRE ATT&CK matrix.  
+It focuses on attack techniques targeting **enterprise and large organizational environments**.
+
+### Mobile Matrix
+The **Mobile Matrix** focuses on attack techniques targeting **mobile devices**.  
+It is used to assess and improve the security of individual and enterprise mobile environments.
+
+### ICS Matrix
+The **ICS Matrix** focuses on attack techniques targeting **Industrial Control Systems (ICS)**.  
+It supports security analysis and defense planning for industrial environments.
+
+---
+
+## What is a Tactic?
+
+A **tactic** represents the attacker’s **objective or goal** at a specific stage of an attack.  
+In MITRE ATT&CK, tactics group related adversary behaviors and appear in the **top row of the matrix**.
+
+---
+
+## Types of Tactics
+
+### Enterprise Tactics
+![Enterprise Tactics](https://github.com/user-attachments/assets/7587e04b-2bf6-4393-9dda-65bc41be3e95)
+
+### Mobile Tactics
+![Mobile Tactics](https://github.com/user-attachments/assets/eb03e680-03bc-402d-9928-03aed2f5681a)
+
+### ICS Tactics
+![ICS Tactics](https://github.com/user-attachments/assets/2d27403c-58c0-4c8a-b8b6-0e617941f73b)
+
+---
+
+## What are Techniques and Sub-Techniques?
+
+While **tactics** describe *what* the attacker wants to achieve, **techniques and sub-techniques** describe *how* the attacker achieves those objectives.  
+They define specific methods used to accomplish each tactic and are mapped under their respective tactics in the matrix.
+
+---
+
+## Types of Techniques and Sub-Techniques
+
+- Enterprise Techniques  
+- Mobile Techniques  
+- ICS Techniques  
+
+---
+
+## What is a Procedure?
+
+A **procedure** describes the **real-world implementation** of a technique or sub-technique.  
+It shows how specific tools, scripts, or malware are used by attackers to carry out a technique in practice.
+
+![Procedure Example](https://github.com/user-attachments/assets/8e0536fc-7c4d-4c2c-9c12-83897108a312)
+
+---
+
+## What are Mitigations?
+
+**Mitigations** are defensive measures mapped to MITRE ATT&CK techniques.  
+Each mitigation includes a **unique ID, name, and description** to guide effective risk reduction and response.
+
+![Mitigations](https://github.com/user-attachments/assets/2985a045-004b-45d8-b18e-78cf262c5925)
+
+---
+
+## Types of Mitigations
+
+- Enterprise Mitigations  
+- Mobile Mitigations  
+- ICS Mitigations  
+
+---
+
+## Groups
+
+**APT (Advanced Persistent Threat) Groups** are organized threat actors that conduct **targeted and sustained cyber attacks**, sometimes with state sponsorship.  
+In MITRE ATT&CK, group profiles map known techniques and behaviors to help identify and analyze adversary activity.
+
+---
+
+## Software
+
+In MITRE ATT&CK, **Software** refers to tools and malware used by threat actors.  
+Each software entry includes a **unique ID, name, and description** to support adversary tracking and analysis.
+
+![Software Example](https://github.com/user-attachments/assets/e15bfb55-b788-4533-9531-5b328a8e31aa)
