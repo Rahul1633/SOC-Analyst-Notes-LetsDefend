@@ -1,7 +1,7 @@
 # 🛡️ What is a SOC?
 
 A **Security Operations Center (SOC)** is a facility where the information security team continuously monitors and analyzes an organization’s security posture.  
-The primary purpose of a SOC is to **detect, analyze, and respond to cybersecurity incidents** using **people, processes, and technology**.
+The primary purpose of a SOC is to detect, analyze, and respond to cybersecurity incidents.
 
 ---
 
