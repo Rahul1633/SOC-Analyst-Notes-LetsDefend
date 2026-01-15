@@ -234,6 +234,9 @@ Each software entry includes a **unique ID, name, and description** to support a
 ![Software Example](https://github.com/user-attachments/assets/e15bfb55-b788-4533-9531-5b328a8e31aa)
 
 
-Introduction to Phishing
-A phishing attack is a type of attack that usually aims to steal the user's personal information by tricking them into clicking on malicious links in emails or running malicious files on their computer.
-Phishing attacks fall into the "Delivery" phase of the Cyber Kill Chain model created to analyze cyber-attacks
+## 🎣 Introduction to Phishing
+
+A **phishing attack** is a type of cyber attack that typically aims to steal a user’s personal or sensitive information by tricking them into clicking malicious links in emails or executing malicious files on their system.
+
+Phishing attacks fall under the **Delivery** phase of the **Cyber Kill Chain** model, as they represent the method used to transmit malicious content to the victim.
+
