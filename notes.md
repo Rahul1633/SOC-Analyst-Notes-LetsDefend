@@ -240,3 +240,15 @@ A **phishing attack** is a type of cyber attack that typically aims to steal a u
 
 Phishing attacks fall under the **Delivery** phase of the **Cyber Kill Chain** model, as they represent the method used to transmit malicious content to the victim.
 
+## What is Malware?
+
+**Malware** is software created by attackers to compromise systems, steal information, disrupt operations, or maintain unauthorized access.
+
+## Types of Malware
+
+- **Backdoor**: Provides persistent unauthorized access to a system.
+- **Adware**: Displays unwanted advertisements and may alter browser settings.
+- **Ransomware**: Encrypts and/or exfiltrates data to extort payment.
+- **Virus**: Self-replicates by infecting other files to maintain persistence.
+- **Worm**: Self-propagates
+
